@@ -1,6 +1,6 @@
 # Interplanetary and Planetary Mission Analysis
  
-This repository contains the final project of the **Orbital Mechanics** course at Politecnico di Milano (Prof. Camilla Colombo, A.Y. 2021-22). It has two parts:
+This repository contains the final project of the **Orbital Mechanics** course at Politecnico di Milano (A.Y. 2021-22). It has two parts:
 - **Interplanetary mission:** the preliminary design of a mission from Mercury to Neptune with a gravity assist at Earth.
 - **Planetary mission:** the analysis of an Earth-observation orbit under J2 and atmospheric drag, compared with real tracking data.
  
