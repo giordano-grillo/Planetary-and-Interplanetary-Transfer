@@ -1,0 +1,13 @@
+# Course functions and Space-Track data (not redistributed)
+course_toolbox/*.m
+planetary_mission/data/*.txt
+
+# MATLAB autosave and backup files
+*.asv
+*.m~
+*.autosave
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
